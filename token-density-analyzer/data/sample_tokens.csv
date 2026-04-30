@@ -1,0 +1,13 @@
+file_name,line_number,token
+file1.c,1,int
+file1.c,1,main
+file1.c,1,(
+file1.c,1,)
+file1.c,2,{
+file1.c,3,int
+file1.c,3,a
+file1.c,3,=
+file1.c,3,10
+file1.c,4,return
+file1.c,4,a
+file1.c,5,}
